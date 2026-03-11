@@ -1,9 +1,14 @@
-baseURL = 'http://www.cyrustheaverage.com/'
+baseURL = 'https://www.cyrustheaverage.com/'
 languageCode = 'en-us'
 title = 'Cyrus the Average'
 theme = 'PaperMod'
 
+[services]
+  [services.googleAnalytics]
+    ID = 'G-2TW5NBC103'
+
 [params]
+  env = "production"
   author = "Cyrus"
 
 [[menus.main]]
